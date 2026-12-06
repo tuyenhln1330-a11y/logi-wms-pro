@@ -1,0 +1,176 @@
+{
+  "products": [
+    {
+      "id": "P1",
+      "sku": "HH-TCC-01",
+      "barcode": "893456700011",
+      "rfid": "RFID-9001",
+      "name": "Mì Hảo Hảo Tôm Chua Cay (Thùng 30 gói)",
+      "weight": 2.25,
+      "abc": "A"
+    },
+    {
+      "id": "P2",
+      "sku": "HH-SC-02",
+      "barcode": "893456700028",
+      "rfid": "RFID-9002",
+      "name": "Mì Hảo Hảo Sa Tế Hành Tím (Thùng 30 gói)",
+      "weight": 2.25,
+      "abc": "A"
+    },
+    {
+      "id": "P3",
+      "sku": "AC-NK-03",
+      "barcode": "893456700035",
+      "rfid": "RFID-9003",
+      "name": "Phở Đệ Nhất Bò (Thùng 30 gói)",
+      "weight": 2.7,
+      "abc": "B"
+    },
+    {
+      "id": "P1796570267538",
+      "sku": "TH-SUA-01-04",
+      "barcode": "893671369190",
+      "rfid": "RFID-9633",
+      "name": "Thùng sữa TH True Milk",
+      "weight": 12,
+      "abc": "A"
+    },
+    {
+      "id": "P1796570293360",
+      "sku": "TH-SUA-03-05",
+      "barcode": "893481484872",
+      "rfid": "RFID-1548",
+      "name": "Thùng sữa TH True Milk",
+      "weight": 12,
+      "abc": "B"
+    },
+    {
+      "id": "P1796570345843",
+      "sku": "TH-SUA-03-06",
+      "barcode": "893914016655",
+      "rfid": "RFID-1809",
+      "name": "Thùng sữa TH True Milk",
+      "weight": 12,
+      "abc": "B"
+    }
+  ],
+  "slots": [
+    {
+      "code": "A-K1-T1-P1",
+      "batches": [
+        {
+          "productId": "P1",
+          "boxes": 60,
+          "exp": "2027-02-15"
+        },
+        {
+          "productId": "P1",
+          "boxes": 30,
+          "exp": "2027-06-06"
+        },
+        {
+          "productId": "P1796570345843",
+          "boxes": 30,
+          "exp": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "code": "A-K1-T1-P2",
+      "batches": [
+        {
+          "productId": "P1",
+          "boxes": 40,
+          "exp": "2027-07-20"
+        }
+      ]
+    },
+    {
+      "code": "A-K1-T2-P1",
+      "batches": [
+        {
+          "productId": "P2",
+          "boxes": 20,
+          "exp": "2027-04-01"
+        }
+      ]
+    },
+    {
+      "code": "A-K1-T2-P2",
+      "batches": []
+    },
+    {
+      "code": "B-K2-T1-P1",
+      "batches": [
+        {
+          "productId": "P3",
+          "boxes": 35,
+          "exp": "2027-05-10"
+        }
+      ]
+    },
+    {
+      "code": "B-K2-T1-P2",
+      "batches": []
+    },
+    {
+      "code": "B-K2-T2-P1",
+      "batches": []
+    },
+    {
+      "code": "B-K2-T2-P2",
+      "batches": []
+    }
+  ],
+  "vouchers": [
+    {
+      "title": "PHIẾU NHẬP KHO",
+      "type": "NHẬP",
+      "code": "PNK-30053",
+      "date": "6/12/2026",
+      "rows": [
+        {
+          "sku": "HH-TCC-01",
+          "name": "Mì Hảo Hảo Tôm Chua Cay (Thùng 30 gói)",
+          "exp": "2027-06-06",
+          "slot": "A-K1-T1-P1",
+          "boxes": 30,
+          "weightKg": 67.5
+        }
+      ]
+    },
+    {
+      "title": "PHIẾU XUẤT KHO (FEFO)",
+      "type": "XUẤT",
+      "code": "PXK-36330",
+      "date": "6/12/2026",
+      "rows": [
+        {
+          "sku": "HH-SC-02",
+          "name": "Mì Hảo Hảo Sa Tế Hành Tím (Thùng 30 gói)",
+          "exp": "2027-04-01",
+          "slot": "A-K1-T2-P1",
+          "boxes": 30,
+          "weightKg": 67.5
+        }
+      ]
+    },
+    {
+      "title": "PHIẾU NHẬP KHO",
+      "type": "NHẬP",
+      "code": "PNK-75275",
+      "date": "6/12/2026",
+      "rows": [
+        {
+          "sku": "TH-SUA-03-06",
+          "name": "Thùng sữa TH True Milk",
+          "exp": "2026-12-06",
+          "slot": "A-K1-T1-P1",
+          "boxes": 30,
+          "weightKg": 360
+        }
+      ]
+    }
+  ]
+}
